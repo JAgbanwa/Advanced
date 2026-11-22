@@ -6,3 +6,4 @@ A website for Quants: [see](https://quantmemo.com/learn).
 
 A great website for academics: [here](https://researcheracademy.elsevier.com).
 
+A great advanced Math YouTube I found [here](https://www.youtube.com/@ejdansu/playlists)
