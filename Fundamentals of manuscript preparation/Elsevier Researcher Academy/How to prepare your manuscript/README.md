@@ -20,5 +20,5 @@ I successfully completed the *How to prepare your manuscript* module offered by 
 ## Course materials
 
 - [Course notes (Markdown transcription)](course-notes.md)
-- [Original handwritten notes](handwritten-notes.webp)
+- [Original handwritten notes (PDF)](1.pdf)
 - [Certificate of Completion (PDF)](prepare-manuscript-certificate.pdf)
