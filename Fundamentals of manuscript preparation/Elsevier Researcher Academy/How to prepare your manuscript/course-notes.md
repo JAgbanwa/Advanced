@@ -1,20 +1,24 @@
-# Course notes: How to prepare your manuscript
+# How to prepare your manuscript
 
-*Transcribed from my handwritten notes, with minor grammatical edits for readability.*
+**Course:** Fundamentals of manuscript preparation  
+**Provider:** Elsevier Researcher Academy  
+**Presenter:** Anthony Newman  
+**Completed:** 12 December 2026  
+**Learner:** Jamal Agbanwa  
+**Status:** Completed — Certificate of Completion earned
 
-## What makes a strong manuscript?
+## Overview
 
-1. A clear and useful message.
-2. Presentation in a logical manner.
-3. Readers can grasp the research.
+I successfully completed the *How to prepare your manuscript* module offered by Elsevier Researcher Academy on 12 December 2026. Upon completing this module, I earned a Certificate of Completion from Elsevier.
 
-## Impact factor
+## Key takeaways
 
-Shows how many times the more recent papers in a journal are cited on average in a given year.
+- A strong manuscript communicates a clear and useful message, presents research logically, and enables readers to grasp the research.
+- The journal impact factor reflects how frequently recent papers in a journal are cited on average in a given year.
+- Before writing a paper, determine whether the research is ready for publication, select the appropriate manuscript type, choose a target journal, and consult its guide for authors.
 
-## Recap: Before writing a paper
+## Course materials
 
-- Determine if you are ready to publish.
-- Decide on the best type of manuscript.
-- Choose a target journal.
-- Check the authors' guide.
+- [Course notes (Markdown transcription)](course-notes.md)
+- [Original handwritten notes (PDF)](1.pdf)
+- [Certificate of Completion (PDF)](prepare-manuscript-certificate.pdf)
