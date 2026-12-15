@@ -4,8 +4,10 @@ A paper from SR Dahmen that's a must-read is [this](https://arxiv.org/pdf/2209.1
 
 A website for Quants: [see](https://quantmemo.com/learn).
 
-A great website for academics: [here](https://researcheracademy.elsevier.com).
+A great website for academics: [here](https://researcheracademy.elsevier.com) and currently in progress :).
 
 A great advanced Math YouTube I found [here](https://www.youtube.com/@ejdansu/playlists).
 
 An open-source version of Overleaf [here](https://github.com/juangomezcruces/Cuartilla).
+
+Looks like a great course on AI Engineering [here](https://generative-ai-course.hks.harvard.edu/spring-2024).
