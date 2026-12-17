@@ -11,3 +11,6 @@ A great advanced Math YouTube I found [here](https://www.youtube.com/@ejdansu/pl
 An open-source version of Overleaf [here](https://github.com/juangomezcruces/Cuartilla).
 
 Looks like a great course on AI Engineering [here](https://generative-ai-course.hks.harvard.edu/spring-2024).
+ 
+I later intend to read research papers, try digesting them and verify them in Lean and store my efforts in a dedicated folder here in this repo.
+Great papers to begin with are Elkies' paper on Elkies-Jahnel algorithm and other papers on Diophantine equations from Ghanaian mathematicians.
