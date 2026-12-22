@@ -13,4 +13,6 @@ An open-source version of Overleaf [here](https://github.com/juangomezcruces/Cua
 Looks like a great course on AI Engineering [here](https://generative-ai-course.hks.harvard.edu/spring-2024).
  
 I later intend to read research papers, try digesting them and verify them in Lean and store my efforts in a dedicated folder here in this repo.
-Great papers to begin with are Elkies' paper on Elkies-Jahnel algorithm and other papers on Diophantine equations from Ghanaian mathematicians.
+Great papers to begin with are Elkies' paper on Elkies-Jahnel algorithm, LLL and other papers on Diophantine equations from Ghanaian mathematicians.
+
+This is a course I found on LinkedIn I hope to return to in the future [here](https://cs329z.stanford.edu).
