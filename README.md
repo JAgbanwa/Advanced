@@ -4,7 +4,7 @@ A paper from SR Dahmen that's a must-read is [this](https://arxiv.org/pdf/2209.1
 
 A website for Quants: [see](https://quantmemo.com/learn).
  
-A great website for academics: [here](https://researcheracademy.elsevier.com) and currently in progress :).
+A great website for academics: [here](https://researcheracademy.elsevier.com) and I've completed it :).
 
 A great advanced Math YouTube I found [here](https://www.youtube.com/@ejdansu/playlists).
 
